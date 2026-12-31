@@ -34,6 +34,7 @@ The website is intended for people who want to improve their Vietnamese, learn e
 viet-with-hunter/
 ├── images/
 │   └── about-photo.jpeg
+├── favicon.png
 ├── favicon.svg
 ├── index.html
 ├── script.js
