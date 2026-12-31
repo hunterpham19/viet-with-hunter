@@ -1,0 +1,438 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A personal project for learning Vietnamese, exploring regional speech, and reconnecting with language and culture.">
+  <title>Viet with Hunter | Learning Vietnamese</title>
+  <meta name="theme-color" content="#19372F">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Viet with Hunter | Learning Vietnamese">
+  <meta property="og:description" content="A personal project for learning Vietnamese, exploring regional speech, and reconnecting with language and culture.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1504805526346-8d03d1ca73de?auto=format&amp;fit=crop&amp;w=1200&amp;h=800&amp;q=80">
+  <meta property="og:image:alt" content="A boat on the water in Ha Long Bay, Vietnam">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+
+  <a class="skip-link" href="#main-content" data-i18n="accessibility.skip">Skip to content</a>
+
+  <header class="navbar">
+    <a href="#top" class="logo" aria-label="Viet with Hunter home" data-i18n-aria="brand.homeLabel">
+      <span class="logo-mark" aria-hidden="true">V</span>
+      <span class="logo-name">Viet with Hunter</span>
+    </a>
+    <nav aria-label="Main navigation" data-i18n-aria="nav.label">
+      <a href="#top" data-i18n="nav.home">Home</a>
+      <a href="#learn" data-i18n="nav.learn">Learn &amp; practice</a>
+      <a href="#everyday-vietnamese" data-i18n="nav.everyday">Everyday Vietnamese</a>
+      <a href="#about" data-i18n="nav.mission">About the project</a>
+    </nav>
+    <div class="language-switch" id="languageSwitch" role="group" aria-label="Choose language">
+      <button class="language-button" id="languageEnglish" type="button" aria-label="English" aria-pressed="true">ENGLISH</button>
+      <button class="language-button" id="languageVietnamese" type="button" aria-label="Vietnamese" aria-pressed="false">VIETNAMESE</button>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="hero" tabindex="-1" data-page-view="home">
+      <div class="hero-visual">
+        <img
+          class="hero-image"
+          src="https://images.unsplash.com/photo-1504805526346-8d03d1ca73de?auto=format&amp;fit=crop&amp;crop=entropy&amp;w=1800&amp;h=1200&amp;q=85"
+          srcset="https://images.unsplash.com/photo-1504805526346-8d03d1ca73de?auto=format&amp;fit=crop&amp;crop=entropy&amp;w=900&amp;h=600&amp;q=80 900w, https://images.unsplash.com/photo-1504805526346-8d03d1ca73de?auto=format&amp;fit=crop&amp;crop=entropy&amp;w=1500&amp;h=1000&amp;q=82 1500w, https://images.unsplash.com/photo-1504805526346-8d03d1ca73de?auto=format&amp;fit=crop&amp;crop=entropy&amp;w=2200&amp;h=1467&amp;q=85 2200w"
+          sizes="100vw"
+          width="1800"
+          height="1200"
+          alt="A boat on the water in Ha Long Bay, Vietnam"
+          data-i18n-alt="hero.imageAlt"
+          fetchpriority="high"
+          decoding="async"
+        >
+        <div class="image-caption">
+          <span class="caption-kicker" data-i18n="hero.captionKicker">HA LONG BAY · VIETNAM</span>
+          <a href="https://unsplash.com/photos/white-watercraft-on-body-of-water-EqQ9oQ0bLis" target="_blank" rel="noopener noreferrer" data-i18n="hero.caption">Photo by Ryan Waring / Unsplash</a>
+        </div>
+      </div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <h1><span data-i18n="hero.heading">Viet with Hunter</span></h1>
+          <p class="hero-description">
+            <span data-i18n="hero.description">Build your vocabulary, practice everyday expressions, and discover how Vietnamese is spoken across different regions.</span>
+          </p>
+          <div class="hero-route" role="img" aria-label="A few stops from Lào Cai to Ho Chi Minh City" data-i18n-aria="hero.routeLabel">
+            <svg class="hero-route-line" viewBox="0 0 1000 160" aria-hidden="true" focusable="false">
+              <path class="route-path" d="M25 85 C65 85 60 50 105 55 S165 112 205 93 S240 43 280 57 S345 112 390 88 S435 55 480 73 S545 118 590 91 S650 50 695 62 S755 117 790 83 S855 49 900 68 S950 137 975 112"></path>
+              <circle class="route-stop" cx="25" cy="85" r="5"></circle>
+              <circle class="route-stop" cx="280" cy="57" r="4"></circle>
+              <circle class="route-stop" cx="480" cy="73" r="4"></circle>
+              <circle class="route-stop" cx="695" cy="62" r="4"></circle>
+              <circle class="route-stop" cx="790" cy="83" r="4"></circle>
+              <circle class="route-stop" cx="975" cy="112" r="5"></circle>
+            </svg>
+            <div class="hero-route-labels">
+              <span class="hero-route-label" data-i18n="hero.cityLaoCai">LÀO CAI</span>
+              <span class="hero-route-label" data-i18n="hero.cityHanoi">HANOI</span>
+              <span class="hero-route-label" data-i18n="hero.cityHaLong">HA LONG BAY</span>
+              <span class="hero-route-label" data-i18n="hero.cityPhongNha">PHONG NHA</span>
+              <span class="hero-route-label" data-i18n="hero.cityHoiAn">HỘI AN</span>
+              <span class="hero-route-label" data-i18n="hero.cityHoChiMinh">HO CHI MINH</span>
+            </div>
+          </div>
+          <p class="hero-stamp" data-i18n="hero.stamp">NORTHERN · CENTRAL · SOUTHERN</p>
+          <div class="hero-actions">
+            <a href="#regions" class="primary-button"><span data-i18n="hero.start">Explore</span><span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="intro about-section" id="about" tabindex="-1" data-page-view="about">
+
+      <h2 class="about-heading" data-i18n="about.heading">A little about me</h2>
+
+      <div class="about-layout">
+
+        <div class="about-copy">
+          <h3 data-i18n="about.greeting">Hi, I'm Hunter.</h3>
+
+          <p data-i18n="about.description">
+            I'm the creator of Viet with Hunter, a personal project that brings together my interests in Vietnamese language and technology. Growing up in a Vietnamese household, I was surrounded by the language and culture from an early age. However, as I got older, I realized that finding resources to learn Vietnamese wasn't always easy. I wanted to improve my understanding of the language, but struggled to find resources that were accessible, engaging, and reflected the way Vietnamese is actually spoken. Through this project, I hope to make learning Vietnamese more interactive and accessible. Whether you're learning something new or building on what you already know, I want this to be a place where you can explore the language at your own pace.
+          </p>
+        </div>
+
+        <div class="about-visual">
+          <img
+            src="images/about-photo.jpeg"
+            alt="A personal photo representing the creator of Viet with Hunter"
+            data-i18n-alt="about.imageAlt"
+          >
+        </div>
+
+      </div>
+
+    </section>
+
+    <section id="learn" tabindex="-1" data-page-view="learn">
+      <section class="practice-lab" id="practice" aria-labelledby="practiceTitle">
+        <div class="practice-lab-heading">
+          <p class="eyebrow" data-i18n="practice.eyebrow">LET’S TRY A FEW QUESTIONS</p>
+          <h3 id="practiceTitle" data-i18n="practice.heading">A few minutes of Vietnamese.</h3>
+          <p data-i18n="practice.description">Pick an activity and take your time. Answers will be in the Southern Dialect.</p>
+        </div>
+        <div class="activity-tabs" role="group" aria-label="Pick something to try" data-i18n-aria="activity.groupLabel">
+          <button class="activity-tab" type="button" data-activity="flashcards" aria-pressed="true" data-i18n="activity.flashcards">Flashcards</button>
+          <button class="activity-tab" type="button" data-activity="quiz" aria-pressed="false" data-i18n="activity.quiz">Pick an answer</button>
+          <button class="activity-tab" type="button" data-activity="viToEn" aria-pressed="false" data-i18n="activity.viToEn">Vietnamese → English</button>
+        </div>
+        <div class="activity-card" id="activityContent"></div>
+      </section>
+    </section>
+
+    <section class="regions" id="regions" tabindex="-1" data-page-view="home">
+      <p class="eyebrow" data-i18n="regions.eyebrow">EXPLORE VIETNAMESE REGIONAL VARIATIONS</p>
+      <h2 data-i18n="regions.heading">Discover Vietnamese Across Three Regions</h2>
+      <p data-i18n="regions.description">Vietnamese is spoken differently across the country. Explore how vocabulary, pronunciation, and everyday expressions vary between Northern, Central, and Southern Vietnam.</p>
+
+      <div class="region-grid">
+
+        <!-- NORTHERN VIETNAMESE -->
+        <article class="region-card region-card--north">
+          <p data-i18n="region.north.label">01 / NORTH</p>
+          <h3 lang="vi">Miền Bắc</h3>
+          <span data-i18n="region.north.name">Northern Vietnamese</span>
+          <span class="region-mark" aria-hidden="true">BẮC</span>
+
+          <button class="region-action disclosure-toggle" type="button" aria-expanded="false" aria-controls="northDetails" data-open-key="region.north.open" data-close-key="region.north.close">
+            <span data-i18n="region.north.open">See Northern examples</span>
+          </button>
+
+          <div class="region-detail" id="northDetails" hidden>
+            <section class="region-learning-group">
+              <h4 data-i18n="region.topic.vocabulary">Words you might hear</h4>
+              <p data-i18n="region.north.vocabulary">In Northern Vietnam, especially around Hanoi, you may hear bát when referring to a bowl of phở (Vietnamese noodle soup), thìa when asking for a spoon, and lợn when talking about pork. These are common words in everyday conversations.</p>
+            </section>
+
+            <section class="region-learning-group">
+              <h4 data-i18n="region.topic.expressions">Everyday phrases</h4>
+              <p data-i18n="region.north.expressions">Vâng ạ is a polite way to answer, especially to an older person. You may hear other responses too; what feels natural depends on the person and situation.</p>
+            </section>
+
+            <section class="region-learning-group">
+              <h4 data-i18n="region.topic.pronunciation">How it sounds</h4>
+              <p data-i18n="region.north.pronunciation">Northern Vietnamese has a clear and recognizable sound. In many Hanoi-area accents, words are spoken with distinct pronunciation and a steady rhythm. Listening to everyday conversations can help you become familiar with how Northern Vietnamese is spoken.</p>
+            </section>
+
+            <section class="region-learning-group">
+              <h4 data-i18n="region.topic.everyday">At home</h4>
+              <p data-i18n="region.north.everyday">In many Northern families, bố is a common word for dad. You might hear “Bố ơi” at home. Family words vary from household to household.</p>
+            </section>
+
+            <section class="region-learning-group region-examples">
+              <h4 data-i18n="region.topic.examples">A family conversation</h4>
+              <p class="region-example">
+                <span lang="vi">A: Bố ơi, con về rồi ạ.</span>
+                <span lang="en" data-i18n="region.north.example1">A: Dad, I’m home.</span>
+              </p>
+              <p class="region-example">
+                <span lang="vi">B: Ừ, vào ăn cơm đi con.</span>
+                <span lang="en" data-i18n="region.north.example2">B: All right, come in and eat.</span>
+              </p>
+            </section>
+          </div>
+        </article>
+
+        <!-- CENTRAL VIETNAMESE -->
+        <article class="region-card region-card--central">
+          <p data-i18n="region.central.label">02 / CENTRAL</p>
+          <h3 lang="vi">Miền Trung</h3>
+          <span data-i18n="region.central.name">Central Vietnamese</span>
+          <span class="region-mark" aria-hidden="true">TRUNG</span>
+
+          <button class="region-action disclosure-toggle" type="button" aria-expanded="false" aria-controls="centralDetails" data-open-key="region.central.open" data-close-key="region.central.close">
+            <span data-i18n="region.central.open">See Central examples</span>
+          </button>
+
+          <div class="region-detail" id="centralDetails" hidden>
+            <section class="region-learning-group">
+              <h4 data-i18n="region.topic.vocabulary">Words you might hear</h4>
+              <p data-i18n="region.central.vocabulary">Central Vietnam has many local varieties. Around Huế, you may hear mô for “where,” răng for “why/how,” and rứa for “so/like that.” These are local examples, not a shared vocabulary for the whole region.</p>
+            </section>
+
+            <section class="region-learning-group">
+              <h4 data-i18n="region.topic.expressions">Everyday phrases</h4>
+              <p data-i18n="region.central.expressions">Rứa hả? is a casual “Oh, is that so?” in some Huế-area speech. You might hear it in family conversation, but not everyone in Central Vietnam uses it.</p>
+            </section>
+
+            <section class="region-learning-group">
+              <h4 data-i18n="region.topic.pronunciation">How it sounds</h4>
+              <p data-i18n="region.central.pronunciation">Central Vietnamese has a distinctive regional sound. Depending on the area, you may notice unique vowel pronunciation, changes in how certain words are spoken, and a recognizable rhythm. The accent can sound different from one Central Vietnamese province to another.</p>
+            </section>
+
+            <section class="region-learning-group">
+              <h4 data-i18n="region.topic.everyday">At home</h4>
+              <p data-i18n="region.central.everyday">Around Huế, some families use mạ for mother. Other families say mẹ or use a different local word, so the word you hear can depend on the family.</p>
+            </section>
+
+            <section class="region-learning-group region-examples">
+              <h4 data-i18n="region.topic.examples">A family conversation</h4>
+              <p class="region-example">
+                <span lang="vi">A: Mạ ơi, con về rồi.</span>
+                <span lang="en" data-i18n="region.central.example1">A: Mom, I’m home.</span>
+              </p>
+              <p class="region-example">
+                <span lang="vi">B: Rứa hả? Con về hồi mô?</span>
+                <span lang="en" data-i18n="region.central.example2">B: Oh, really? When did you get back?</span>
+              </p>
+              <p class="region-example-note" data-i18n="region.central.exampleNote">These are Huế-area examples. Words like mạ, rứa, and mô aren’t used in every Central community.</p>
+            </section>
+          </div>
+        </article>
+
+        <!-- SOUTHERN VIETNAMESE -->
+        <article class="region-card region-card--south">
+          <p data-i18n="region.south.label">03 / SOUTH</p>
+          <h3 lang="vi">Miền Nam</h3>
+          <span data-i18n="region.south.name">Southern Vietnamese</span>
+          <span class="region-mark" aria-hidden="true">NAM</span>
+
+          <button class="region-action disclosure-toggle" type="button" aria-expanded="false" aria-controls="southDetails" data-open-key="region.south.open" data-close-key="region.south.close">
+            <span data-i18n="region.south.open">See Southern examples</span>
+          </button>
+
+          <div class="region-detail" id="southDetails" hidden>
+            <section class="region-learning-group">
+              <h4 data-i18n="region.topic.vocabulary">Words you might hear</h4>
+              <p data-i18n="region.south.vocabulary">In Southern Vietnam, you may hear tô when referring to a bowl of phở, muỗng when asking for a spoon, and heo when talking about pork. These words are commonly used in everyday conversations.</p>
+            </section>
+
+            <section class="region-learning-group">
+              <h4 data-i18n="region.topic.expressions">Everyday phrases</h4>
+              <p data-i18n="region.south.expressions">Dạ can be a respectful yes or acknowledgement, especially in family conversation. You’ll hear it elsewhere too; whether it fits depends on who you’re speaking with.</p>
+            </section>
+
+            <section class="region-learning-group">
+              <h4 data-i18n="region.topic.pronunciation">How it sounds</h4>
+              <p data-i18n="region.south.pronunciation">Southern Vietnamese is often recognized by its relaxed, flowing rhythm and distinctive pronunciation. Words are commonly spoken with a smooth, conversational sound. Pronunciation can also vary between areas such as Ho Chi Minh City and the Mekong Delta.</p>
+            </section>
+
+            <section class="region-learning-group">
+              <h4 data-i18n="region.topic.everyday">At home</h4>
+              <p data-i18n="region.south.everyday">Ba and má are familiar words for parents in many Southern families. You may also hear vô where someone else says vào; people usually understand both.</p>
+            </section>
+
+            <section class="region-learning-group region-examples">
+              <h4 data-i18n="region.topic.examples">A family conversation</h4>
+              <p class="region-example">
+                <span lang="vi">A: Ba ơi, con về rồi.</span>
+                <span lang="en" data-i18n="region.south.example1">A: Dad, I’m home.</span>
+              </p>
+              <p class="region-example">
+                <span lang="vi">B: Ừ, vô ăn cơm đi con.</span>
+                <span lang="en" data-i18n="region.south.example2">B: All right, come in and eat.</span>
+              </p>
+            </section>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="everyday-section" id="everyday-vietnamese" aria-labelledby="everydayTitle" tabindex="-1" data-page-view="everyday-vietnamese" hidden>
+      <p class="eyebrow" data-i18n="everyday.eyebrow">A FEW PHRASES FOR EVERYDAY LIFE</p>
+      <h2 id="everydayTitle" data-i18n="everyday.heading">Everyday Vietnamese</h2>
+      <p class="everyday-description" data-i18n="everyday.description">Useful words and expressions for home, family, meals, and conversations. Each phrase includes an example to show how it can be used.</p>
+      <div class="everyday-grid">
+        <article class="everyday-category">
+          <h3 data-i18n="everyday.category.greetings">Greetings and introductions</h3>
+          <div class="everyday-entry">
+            <p class="everyday-field-label" data-i18n="everyday.label.vietnamese">Vietnamese</p>
+            <h4 class="everyday-phrase" lang="vi">Mình tên là...</h4>
+            <p><span class="everyday-field-label" data-i18n="everyday.label.meaning">English meaning</span><span aria-hidden="true">: </span><span lang="en">My name is...</span></p>
+            <p><span class="everyday-field-label" data-i18n="everyday.label.example">Example</span><span aria-hidden="true">: </span><span lang="vi">Mình tên là Hunter. Còn bạn?</span><span class="everyday-example-translation" lang="en">My name is Hunter. How about you?</span></p>
+            <p class="everyday-note"><span class="everyday-field-label" data-i18n="everyday.label.note">Usage note</span><span aria-hidden="true">: </span><span data-i18n="everyday.note.pronoun">Mình is a casual way to say “I”; pronouns depend on who you’re speaking with.</span></p>
+          </div>
+          <div class="everyday-entry">
+            <p class="everyday-field-label" data-i18n="everyday.label.vietnamese">Vietnamese</p>
+            <h4 class="everyday-phrase" lang="vi">Rất vui được gặp bạn</h4>
+            <p>
+              <span class="everyday-field-label" data-i18n="everyday.label.meaning">English meaning</span>
+              <span aria-hidden="true">: </span>
+              <span lang="en">Nice to meet you</span>
+            </p>
+            <p>
+              <span class="everyday-field-label" data-i18n="everyday.label.example">Example</span>
+              <span aria-hidden="true">: </span>
+              <span lang="vi">Xin chào, rất vui được gặp bạn.</span>
+              <span class="everyday-example-translation" lang="en">Hello, nice to meet you.</span>
+            </p>
+            <p class="everyday-note">
+              <span class="everyday-field-label" data-i18n="everyday.label.note">Usage note</span>
+              <span aria-hidden="true">: </span>
+              <span data-i18n="everyday.note.meeting">This expression is commonly used when meeting someone for the first time.</span>
+            </p>
+          </div>
+        </article>
+        <article class="everyday-category">
+          <h3 data-i18n="everyday.category.family">Family and relationships</h3>
+          <div class="everyday-entry">
+            <p class="everyday-field-label" data-i18n="everyday.label.vietnamese">Vietnamese</p>
+            <h4 class="everyday-phrase" lang="vi">Em</h4>
+            <p>
+              <span class="everyday-field-label" data-i18n="everyday.label.meaning">English meaning</span>
+              <span aria-hidden="true">: </span>
+              <span lang="en">Younger sibling</span>
+            </p>
+            <p>
+              <span class="everyday-field-label" data-i18n="everyday.label.example">Example</span>
+              <span aria-hidden="true">: </span>
+              <span lang="vi">Em thích đọc sách.</span>
+              <span class="everyday-example-translation" lang="en">My younger sibling likes reading.</span>
+            </p>
+            <p class="everyday-note">
+              <span class="everyday-field-label" data-i18n="everyday.label.note">Usage note</span>
+              <span aria-hidden="true">: </span>
+              <span data-i18n="everyday.note.em">Em is used for a younger sibling and can also be used to address someone younger than you.</span>
+            </p>
+          </div>
+
+          <div class="everyday-entry">
+            <p class="everyday-field-label" data-i18n="everyday.label.vietnamese">Vietnamese</p>
+            <h4 class="everyday-phrase" lang="vi">Anh</h4>
+            <p>
+              <span class="everyday-field-label" data-i18n="everyday.label.meaning">English meaning</span>
+              <span aria-hidden="true">: </span>
+              <span lang="en">Older brother</span>
+            </p>
+            <p>
+              <span class="everyday-field-label" data-i18n="everyday.label.example">Example</span>
+              <span aria-hidden="true">: </span>
+              <span lang="vi">Anh đi học mỗi ngày.</span>
+              <span class="everyday-example-translation" lang="en">My older brother goes to school every day.</span>
+            </p>
+            <p class="everyday-note">
+              <span class="everyday-field-label" data-i18n="everyday.label.note">Usage note</span>
+              <span aria-hidden="true">: </span>
+              <span data-i18n="everyday.note.anh">Anh refers to an older brother and can also be used to address an older male.</span>
+            </p>
+          </div>
+        </article>
+        <article class="everyday-category">
+          <h3 data-i18n="everyday.category.food">Food and ordering</h3>
+          <div class="everyday-entry">
+            <p class="everyday-field-label" data-i18n="everyday.label.vietnamese">Vietnamese</p>
+            <h4 class="everyday-phrase" lang="vi">Cho mình một phần cơm gà.</h4>
+            <p><span class="everyday-field-label" data-i18n="everyday.label.meaning">English meaning</span><span aria-hidden="true">: </span><span lang="en">Could I have a serving of chicken rice?</span></p>
+            <p><span class="everyday-field-label" data-i18n="everyday.label.example">Example</span><span aria-hidden="true">: </span><span lang="vi">Cho mình một phần cơm gà, ít cay nhé.</span><span class="everyday-example-translation" lang="en">Could I have chicken rice, not too spicy?</span></p>
+          </div>
+          <div class="everyday-entry">
+            <p class="everyday-field-label" data-i18n="everyday.label.vietnamese">Vietnamese</p>
+            <h4 class="everyday-phrase" lang="vi">Món này có cay không?</h4>
+            <p>
+              <span class="everyday-field-label" data-i18n="everyday.label.meaning">English meaning</span>
+              <span aria-hidden="true">: </span>
+              <span lang="en">Is this dish spicy?</span>
+            </p>
+            <p>
+              <span class="everyday-field-label" data-i18n="everyday.label.example">Example</span>
+              <span aria-hidden="true">: </span>
+              <span lang="vi">Món này có cay không? Tôi không ăn được cay.</span>
+              <span class="everyday-example-translation" lang="en">Is this dish spicy? I can't eat spicy food.</span>
+            </p>
+            <p class="everyday-note">
+              <span class="everyday-field-label" data-i18n="everyday.label.note">Usage note</span>
+              <span aria-hidden="true">: </span>
+              <span data-i18n="everyday.note.spicy">This question is useful when ordering food and asking about how spicy a dish is.</span>
+            </p>
+          </div>
+        </article>
+        <article class="everyday-category">
+          <h3 data-i18n="everyday.category.conversation">Everyday conversations</h3>
+          <div class="everyday-entry">
+            <p class="everyday-field-label" data-i18n="everyday.label.vietnamese">Vietnamese</p>
+            <h4 class="everyday-phrase" lang="vi">Không sao.</h4>
+            <p><span class="everyday-field-label" data-i18n="everyday.label.meaning">English meaning</span><span aria-hidden="true">: </span><span lang="en">It’s okay; no problem</span></p>
+            <p><span class="everyday-field-label" data-i18n="everyday.label.example">Example</span><span aria-hidden="true">: </span><span lang="vi">Không sao, mình đợi được.</span><span class="everyday-example-translation" lang="en">No worries, I can wait.</span></p>
+            <p class="everyday-note"><span class="everyday-field-label" data-i18n="everyday.label.note">Usage note</span><span aria-hidden="true">: </span><span data-i18n="everyday.note.noProblem">Its meaning depends on context; it can reassure someone or mean that something isn’t a problem.</span></p>
+          </div>
+        </article>
+        <article class="everyday-category">
+          <h3 data-i18n="everyday.category.questions">Common questions and responses</h3>
+          <div class="everyday-entry">
+            <p class="everyday-field-label" data-i18n="everyday.label.vietnamese">Vietnamese</p>
+            <h4 class="everyday-phrase" lang="vi">Bạn khỏe không?</h4>
+            <p><span class="everyday-field-label" data-i18n="everyday.label.meaning">English meaning</span><span aria-hidden="true">: </span><span lang="en">How are you?</span></p>
+            <p><span class="everyday-field-label" data-i18n="everyday.label.example">Example</span><span aria-hidden="true">: </span><span lang="vi">Mình khỏe, cảm ơn. Còn bạn?</span><span class="everyday-example-translation" lang="en">I’m well, thanks. How about you?</span></p>
+          </div>
+        </article>
+        <article class="everyday-category">
+          <h3 data-i18n="everyday.category.home">Expressions used at home</h3>
+          <div class="everyday-entry">
+            <p class="everyday-field-label" data-i18n="everyday.label.vietnamese">Vietnamese</p>
+            <h4 class="everyday-phrase" lang="vi">Con về rồi ạ.</h4>
+            <p><span class="everyday-field-label" data-i18n="everyday.label.meaning">English meaning</span><span aria-hidden="true">: </span><span lang="en">I’m home.</span></p>
+            <p><span class="everyday-field-label" data-i18n="everyday.label.example">Example</span><span aria-hidden="true">: </span><span lang="vi">Con về rồi ạ, má ơi.</span><span class="everyday-example-translation" lang="en">I’m home, Mom.</span></p>
+            <p class="everyday-note"><span class="everyday-field-label" data-i18n="everyday.label.note">Usage note</span><span aria-hidden="true">: </span><span data-i18n="everyday.note.home">Con is often used by children when speaking to parents; address terms vary with age and relationship.</span></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+
+  </main>
+
+  <footer>
+    <a href="#top" class="logo" aria-label="Viet with Hunter home" data-i18n-aria="brand.homeLabel">Viet with Hunter</a>
+    <p data-i18n="footer.tagline">Thanks for stopping by. I’m glad we’re learning Vietnamese together.</p>
+    <p data-i18n="footer.credit">A personal project by Hunter.</p>
+  </footer>
+
+</body>
+</html>
