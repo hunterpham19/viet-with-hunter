@@ -48,6 +48,6 @@ I wanted to create something that connected my interests in Vietnamese and techn
 
 ---
 
-Created by Hunter
+Vibe coded by Hunter
 
 [Visit Viet with Hunter](https://vietwithhunter.com)
